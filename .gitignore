@@ -1,0 +1,7 @@
+node-portable/
+node_modules/
+dist/
+.trae/
+*.log
+.env
+.env.local
